@@ -215,4 +215,4 @@ https://github.com/AryaNanda18/EventEase
 ![My Registrations](screenshots/my-registrations.png)
 
 ### Organizer Dashboard
-![Organizer Dashboard](screenshots/organizer-dashboard.png)
+![Organizer Dashboard](screenshots/organizer-dashboard.jpeg)
