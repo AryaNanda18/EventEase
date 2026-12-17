@@ -1,4 +1,4 @@
-# EventEase – College Event Registration and Management System
+# EventEase ï¿½ College Event Registration and Management System
 
 EventEase is a MERN stack web application that simplifies college event management. Students can discover events and manage registrations, while organizers can create and manage their own events.
 
@@ -39,17 +39,17 @@ EventEase is a MERN stack web application that simplifies college event manageme
 ```text
 mernstack/
 +-- backend/
-¦   +-- config/
-¦   +-- controllers/
-¦   +-- middleware/
-¦   +-- models/
-¦   +-- routes/
-¦   +-- server.js
+ï¿½   +-- config/
+ï¿½   +-- controllers/
+ï¿½   +-- middleware/
+ï¿½   +-- models/
+ï¿½   +-- routes/
+ï¿½   +-- server.js
 +-- frontend/
-¦   +-- public/
-¦   +-- src/
+ï¿½   +-- public/
+ï¿½   +-- src/
 +-- docs/
-¦   +-- Code0-Development-Activity-Report.md
+ï¿½   +-- Code0-Development-Activity-Report.md
 +-- README.md
 ```
 
@@ -199,3 +199,20 @@ Generated suggestions were reviewed and tested rather than accepted without veri
 ## Repository
 
 https://github.com/AryaNanda18/EventEase
+
+## Screenshots
+
+### Login Page
+![Login Page](screenshots/login.png)
+
+### Events Listing
+![Events Listing](screenshots/events.png)
+
+### Event Details
+![Event Details](screenshots/event-details.png)
+
+### My Registrations
+![My Registrations](screenshots/my-registrations.png)
+
+### Organizer Dashboard
+![Organizer Dashboard](screenshots/organizer-dashboard.png)
